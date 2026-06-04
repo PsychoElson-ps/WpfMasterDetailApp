@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "WpfMasterDetailApp/1.0.0": {
+        "runtime": {
+          "WpfMasterDetailApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WpfMasterDetailApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
